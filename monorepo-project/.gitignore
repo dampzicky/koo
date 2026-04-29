@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.next/
+.turbo/
+*.log
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+apps/web/.next/
+apps/mobile/dist/
+apps/miniapp/dist/
+
+# Expo
+apps/mobile/.expo/
+apps/mobile/*.jks
+apps/mobile/*.keystore
+
+# Taro
+apps/miniapp/.temp/
+apps/miniapp/node_modules/.cache/

@@ -1,0 +1,25 @@
+{
+  "name": "fullstack-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "全栈 Monorepo: Web (Next.js) + Mobile (Expo) + MiniApp (Taro) + Shared",
+  "scripts": {
+    "dev": "turbo dev",
+    "dev:web": "turbo dev --filter=web",
+    "dev:mobile": "turbo dev --filter=mobile",
+    "dev:miniapp": "turbo dev --filter=miniapp",
+    "build": "turbo build",
+    "build:web": "turbo build --filter=web",
+    "build:shared": "turbo build --filter=@repo/shared",
+    "lint": "turbo lint",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.9.0"
+  },
+  "packageManager": "pnpm@10.28.1",
+  "engines": {
+    "node": ">=18"
+  }
+}
